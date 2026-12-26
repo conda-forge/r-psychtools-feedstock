@@ -3,7 +3,7 @@
 
 package:
   name: r-psychtools
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 0a4bc9fb9efaad3c790d28a44ef065fe1a761131c54c33b384730af995be66f1
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
